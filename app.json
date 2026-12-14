@@ -16,7 +16,8 @@
         "monochromeImage": "./assets/monochrome-icon.png",
         "backgroundColor": "#4F46E5"
       },
-      "permissions": ["com.android.vending.BILLING"]
+      "permissions": ["com.android.vending.BILLING"],
+      "blockedPermissions": ["android.permission.SYSTEM_ALERT_WINDOW", "android.permission.RECORD_AUDIO"]
     },
     "web": { "favicon": "./assets/favicon.png" },
     "plugins": [
