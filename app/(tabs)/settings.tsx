@@ -27,7 +27,7 @@ export default function Settings() {
         <Text style={[s.muted, { marginBottom: 10 }]}>No account needed. Drafts stay on your device. Text is sent to our AI service only when you tap “AI writing check”.</Text>
         <Button title="Privacy policy" variant="ghost" onPress={() => Linking.openURL(PRIVACY_URL)} />
       </Card>
-      <Text style={[s.muted, { textAlign: 'center' }]}>TextCraft: Word Counter v{Constants.expoConfig?.version}</Text>
+      <Text style={[s.muted, { textAlign: 'center' }]}>Text Counter v{Constants.expoConfig?.version}</Text>
     </ScrollView>
   );
 }
