@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "TextCraft: Word Counter",
+    "name": "TextCraft",
     "slug": "textcraft-word-counter",
     "scheme": "textcraft",
     "version": "1.0.0",
@@ -9,8 +9,8 @@
     "userInterfaceStyle": "light",
     "ios": { "bundleIdentifier": "com.textcounter.app", "supportsTablet": true },
     "android": {
-      "package": "com.ankhosting.textcraft",
-      "versionCode": 10,
+      "package": "com.textcounter.app",
+      "versionCode": 12,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "monochromeImage": "./assets/monochrome-icon.png",
@@ -22,7 +22,7 @@
     "plugins": [
       "expo-router",
       "expo-status-bar",
-      ["expo-build-properties", {}],
+      ["expo-build-properties", { "android": { "compileSdkVersion": 37, "targetSdkVersion": 36 } }],
       ["react-native-google-mobile-ads", {
         "androidAppId": "REPLACE_WITH_ADMOB_ANDROID_APP_ID"
       }],
