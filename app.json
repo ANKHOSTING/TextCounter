@@ -16,7 +16,8 @@
         "monochromeImage": "./assets/monochrome-icon.png",
         "backgroundColor": "#4F46E5"
       },
-      "permissions": ["com.android.vending.BILLING"]
+      "permissions": ["com.android.vending.BILLING"],
+      "blockedPermissions": ["android.permission.SYSTEM_ALERT_WINDOW", "android.permission.RECORD_AUDIO"]
     },
     "web": { "favicon": "./assets/favicon.png" },
     "plugins": [
@@ -32,7 +33,8 @@
         "resizeMode": "contain",
         "backgroundColor": "#EEF2FF"
       }],
-      "./plugins/with-no-test-admob.js"
+      "./plugins/with-no-test-admob.js",
+      ["./plugins/with-release-signing.js", { "propertiesPath": "~/.config/grokbot/textcraft_word_counter_upload/keystore.properties" }]
     ],
     "experiments": { "typedRoutes": true },
     "extra": { "eas": { "projectId": "REPLACE_WITH_EAS_PROJECT_ID" } }
