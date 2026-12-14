@@ -11,7 +11,7 @@ The app runs with **zero configuration**: all counting, analysis and drafts work
 
 ### Package and versionCode
 - `android.package` is **`com.textcounter.app`** to match the existing Play Console app. Do not change it.
-- `android.versionCode` is set to **12** so it exceeds earlier uploads (10 in repo, 11 in a local build). If Play says "version code already used", raise it in `app.json` (e.g. 11, 20) and rebuild. Bump it on every upload.
+- `android.versionCode` is set to **12** so it exceeds earlier uploads (10 in repo, 11 in a local build). If Play says "version code already used", raise it in `app.json` (e.g. 13, 20) and rebuild. Bump it on every upload.
 - If Play rejects the AAB for a **signing key mismatch**, the earlier upload was signed with a different key. In Play Console → App integrity, either let EAS use the existing upload key (`eas credentials` → upload your keystore) or request an upload-key reset.
 
 ## 2. AI writing check (Supabase + Fireworks AI, or any OpenAI-compatible provider)

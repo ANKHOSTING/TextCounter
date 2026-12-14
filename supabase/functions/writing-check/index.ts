@@ -106,7 +106,7 @@ async function hmacIpKey(ip: string, secret: string): Promise<string> {
   return Array.from(new Uint8Array(d), (b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-const SYSTEM = `You are TextCraft, a careful proofreader. Find spelling, grammar, and punctuation mistakes and give brief style suggestions.
+const SYSTEM = `You are Text Counter, a careful proofreader. Find spelling, grammar, and punctuation mistakes and give brief style suggestions.
 Respond ONLY with JSON: {"issues":[{"type":"spelling"|"grammar"|"punctuation"|"style","original":"exact text","suggestion":"replacement","explanation":"short reason"}],
 "suggestions":["up to 3 short overall writing tips"],"correctedText":"the full text with spelling, grammar and punctuation fixed, keeping the author's voice and meaning"}.
 Keep the same language as the input. If there are no issues, return an empty issues array and the original text.`;
