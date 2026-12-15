@@ -23,7 +23,11 @@
     "plugins": [
       "expo-router",
       "expo-status-bar",
-      ["expo-build-properties", { "android": { "compileSdkVersion": 37, "targetSdkVersion": 36 } }],
+      ["expo-build-properties", { "android": {
+        "compileSdkVersion": 37,
+        "targetSdkVersion": 36,
+        "extraProguardRules": "-keep class * extends androidx.room.RoomDatabase { <init>(); }"
+      } }],
       ["react-native-google-mobile-ads", {
         "androidAppId": "REPLACE_WITH_ADMOB_ANDROID_APP_ID"
       }],
