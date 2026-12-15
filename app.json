@@ -34,7 +34,7 @@
         "backgroundColor": "#EEF2FF"
       }],
       "./plugins/with-no-test-admob.js",
-      ["./plugins/with-release-signing.js", { "propertiesPath": "~/.config/grokbot/textcraft_word_counter_upload/keystore.properties" }]
+      ["./plugins/with-release-signing.js", { "propertiesPath": "~/.config/grokbot/textcounter_play_upload/keystore.properties" }]
     ],
     "experiments": { "typedRoutes": true },
     "extra": { "eas": { "projectId": "REPLACE_WITH_EAS_PROJECT_ID" } }
