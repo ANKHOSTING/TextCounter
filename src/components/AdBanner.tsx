@@ -12,7 +12,7 @@ export function AdBanner() {
   const [loaded, setLoaded] = useState(false);
   if (!ADS_ENABLED || !BANNER_UNIT_ID || pro || !adsReady) return null;
   return (
-    // Before load / after a failed load the banner is taken out of flow (absolute, out of layout) so the
+    // Until the first successful load the banner is taken out of flow (absolute, out of layout) so the
     // ScrollView above reaches the tab bar, while the native ad view keeps its size and can still load.
     <View
       pointerEvents={loaded ? 'auto' : 'none'}
@@ -24,8 +24,9 @@ export function AdBanner() {
     >
       <BannerAd unitId={BANNER_UNIT_ID} size={BannerAdSize.ANCHORED_ADAPTIVE_BANNER}
         requestOptions={{ requestNonPersonalizedAdsOnly: true }}
-        onAdLoaded={(d) => setLoaded(!!d && d.height > 0)}
-        onAdFailedToLoad={() => setLoaded(false)} />
+        // Sticky on purpose: once an ad has loaded, never collapse. A failed auto-refresh still fires
+        // onAdFailedToLoad while Android keeps showing the last ad, which must keep its layout space.
+        onAdLoaded={(d) => { if (d && d.height > 0) setLoaded(true); }} />
     </View>
   );
 }
